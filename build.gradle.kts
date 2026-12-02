@@ -1,8 +1,8 @@
 plugins {
   id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.2"
-  kotlin("plugin.spring") version "2.4.21"
-  kotlin("plugin.jpa") version "2.4.21"
-  id("org.jetbrains.kotlin.plugin.noarg") version "2.4.21"
+  kotlin("plugin.spring") version "2.5.0"
+  kotlin("plugin.jpa") version "2.5.0"
+  id("org.jetbrains.kotlin.plugin.noarg") version "2.5.0"
   idea
   id("org.owasp.dependencycheck") version "13.0.0"
 }
@@ -28,7 +28,7 @@ dependencies {
   implementation("org.jetbrains.kotlinx:kotlinx-coroutines-reactor")
   implementation("io.opentelemetry.instrumentation:opentelemetry-instrumentation-annotations:2.34.0")
   implementation("org.springframework.data:spring-data-commons:4.2.0")
-  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.0")
+  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
   implementation("org.springframework.boot:spring-boot-starter-data-jpa")
   implementation("org.freemarker:freemarker:2.3.35")
 
@@ -40,7 +40,7 @@ dependencies {
   testImplementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter-test:3.1.0")
   testImplementation("org.springframework.boot:spring-boot-starter-webflux-test")
   testImplementation("org.wiremock:wiremock-standalone:3.13.2")
-  testImplementation("org.awaitility:awaitility-kotlin:4.3.0")
+  testImplementation("org.awaitility:awaitility-kotlin:4.4.0")
   testImplementation("org.testcontainers:testcontainers-localstack:2.0.5")
 }
 
